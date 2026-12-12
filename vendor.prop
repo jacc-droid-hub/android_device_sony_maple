@@ -10,6 +10,8 @@ ro.vendor.xperiaparts.aging.node=/sys/class/power_supply/bms/device/batt_aging_l
 ro.vendor.xperiaparts.aging.min=1
 ro.vendor.xperiaparts.aging.max_mv=4350
 ro.vendor.xperiaparts.aging.min_mv=4300
+# Its lowest profile is only 50 mV down, so offer the 70 % charge limit as on single-profile phones
+ro.vendor.xperiaparts.lrc.low=true
 
 # XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
 ro.vendor.xperiaparts.stock_density=480
