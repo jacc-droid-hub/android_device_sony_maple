@@ -7,7 +7,7 @@
 
 set -e
 
-export DEVICE=lilac
+export DEVICE=maple
 export DEVICE_COMMON=yoshino-common
 export VENDOR=sony
 

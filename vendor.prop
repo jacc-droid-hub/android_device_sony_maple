@@ -1,6 +1,3 @@
-# Disable HDR
-vendor.display.hwc_disable_hdr=1
-
 # Radio
 persist.vendor.radio.block_allow_data=1
 
@@ -8,20 +5,19 @@ persist.vendor.radio.block_allow_data=1
 vendor.ultra_dim.default=17500
 vendor.ultra_dim.low=5000
 
-# XperiaParts charge profile: FG aging profiles 0 (4380 mV) .. 4 (4245 mV)
+# XperiaParts charge profile: FG aging profiles 0 (4350 mV) .. 1 (4300 mV)
 ro.vendor.xperiaparts.aging.node=/sys/class/power_supply/bms/device/batt_aging_level
-ro.vendor.xperiaparts.aging.min=4
-ro.vendor.xperiaparts.aging.max_mv=4380
-ro.vendor.xperiaparts.aging.min_mv=4245
+ro.vendor.xperiaparts.aging.min=1
+ro.vendor.xperiaparts.aging.max_mv=4350
+ro.vendor.xperiaparts.aging.min_mv=4300
 
 # XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
-ro.vendor.xperiaparts.stock_density=320
-# No panel_density: the panel (~319 ppi) is the stock density, which XperiaParts already offers
+ro.vendor.xperiaparts.stock_density=480
 
 # Recovery adb/sideload USB IDs: Sony's, as Android uses (see bootable/recovery etc/init.rc)
 ro.vendor.recovery.usb.vid=0x0FCE
-ro.vendor.recovery.usb.adb.pid=0x01F4
+ro.vendor.recovery.usb.adb.pid=0x01F1
 
-# Sony USB product ID suffix (0x<mode>1F4): yoshino-common's USB configs and XperiaParts USB
+# Sony USB product ID suffix (0x<mode>1F1): yoshino-common's USB configs and XperiaParts USB
 # mass storage build their product IDs from it
-ro.vendor.usb.pid_suffix=1F4
+ro.vendor.usb.pid_suffix=1F1

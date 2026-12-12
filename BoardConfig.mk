@@ -15,34 +15,36 @@
 
 ### INHERIT FROM YOSHINO-COMMON
 include device/sony/yoshino-common/BoardConfigCommon.mk
-include vendor/sony/lilac/BoardConfigVendor.mk
+include vendor/sony/maple/BoardConfigVendor.mk
 
-DEVICE_PATH := device/sony/lilac
+DEVICE_PATH := device/sony/maple
 
 PRODUCT_PLATFORM := yoshino
 
 ### BOOTLOADER
-TARGET_BOOTLOADER_BOARD_NAME := G8441
+TARGET_BOOTLOADER_BOARD_NAME := G8141
 
 ### KERNEL
-TARGET_KERNEL_CONFIG := lineage-msm8998-yoshino-lilac_defconfig
+TARGET_KERNEL_CONFIG := lineage-msm8998-yoshino-maple_defconfig
 
-BOARD_KERNEL_CMDLINE += androidboot.hardware=lilac
+BOARD_KERNEL_CMDLINE += androidboot.hardware=maple
 
 ### PARTITIONS
 # See also /proc/partitions on the device
-BOARD_SYSTEMIMAGE_PARTITION_SIZE := 5242880000
-BOARD_USERDATAIMAGE_PARTITION_SIZE := 23753875456
-BOARD_VENDORIMAGE_PARTITION_SIZE := 1610612736
+BOARD_SYSTEMIMAGE_PARTITION_SIZE := 7707033600
+BOARD_USERDATAIMAGE_PARTITION_SIZE := 54587760640
+# /vendor is the oem partition (maple launched without a vendor partition)
+BOARD_VENDORIMAGE_PARTITION_SIZE := 419430400
 
 ### DISPLAY
-TARGET_SCREEN_DENSITY := 240
+# 5.46" 2160x3840 panel; Android renders 1080x1920 (~403 ppi); about 0.75 x ppi like the other trees
+TARGET_SCREEN_DENSITY := 300
 
 ### PROPS
 # Add device-specific ones
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
-# Recovery at the stock density bucket (stock 320 dpi; Android itself runs lower, which made
+# Recovery at the stock density bucket (stock 480 dpi; Android itself runs lower, which made
 # recovery small)
-TARGET_RECOVERY_DENSITY := xhdpi
+TARGET_RECOVERY_DENSITY := xxhdpi
