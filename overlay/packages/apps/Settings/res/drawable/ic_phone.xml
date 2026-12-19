@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Xperia XZ Premium's front (77 x 156 mm, 5.46" 16:9 screen), for the phone
+     pictures in Resurrection tools; generated from the phone's measurements -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="770dp"
+    android:height="1560dp"
+    android:viewportWidth="770.0"
+    android:viewportHeight="1560.0">
+  <path
+      android:fillColor="#323232"
+      android:pathData="M70.0,0.0h630.0a70.0,70.0 0,0 1,70.0,70.0v1420.0a70.0,70.0 0,0 1,-70.0,70.0h-630.0a70.0,70.0 0,0 1,-70.0,-70.0v-1420.0a70.0,70.0 0,0 1,70.0,-70.0z"/>
+  <path
+      android:fillColor="#111111"
+      android:pathData="M45.0,175.6h679.9v1208.7h-679.9z"/>
+</vector>
