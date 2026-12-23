@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- The Xperia XZ Premium's front (77 x 156 mm, 5.46" 16:9 screen), for the phone
-     pictures in Resurrection tools; generated from the phone's measurements -->
+     pictures in Resurrection tools; generated from the phone's measurements.
+     On its side, the top at the left -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="770dp"
-    android:height="1560dp"
-    android:viewportWidth="770.0"
-    android:viewportHeight="1560.0">
-  <path
-      android:fillColor="#323232"
-      android:pathData="M70.0,0.0h630.0a70.0,70.0 0,0 1,70.0,70.0v1420.0a70.0,70.0 0,0 1,-70.0,70.0h-630.0a70.0,70.0 0,0 1,-70.0,-70.0v-1420.0a70.0,70.0 0,0 1,70.0,-70.0z"/>
-  <path
-      android:fillColor="#111111"
-      android:pathData="M45.0,175.6h679.9v1208.7h-679.9z"/>
+    android:width="1560dp"
+    android:height="770dp"
+    android:viewportWidth="1560.0"
+    android:viewportHeight="770.0">
+  <group android:translateY="770.0" android:rotation="-90">
+    <path
+        android:fillColor="#323232"
+        android:pathData="M70.0,0.0h630.0a70.0,70.0 0,0 1,70.0,70.0v1420.0a70.0,70.0 0,0 1,-70.0,70.0h-630.0a70.0,70.0 0,0 1,-70.0,-70.0v-1420.0a70.0,70.0 0,0 1,70.0,-70.0z"/>
+    <path
+        android:fillColor="#111111"
+        android:pathData="M45.0,175.6h679.9v1208.7h-679.9z"/>
+    <path
+        android:strokeColor="#111111"
+        android:strokeWidth="12.0"
+        android:strokeLineCap="round"
+        android:pathData="M335.0,87.8h100.0"/>
+  </group>
 </vector>
